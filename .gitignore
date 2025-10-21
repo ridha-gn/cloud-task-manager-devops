@@ -1,0 +1,9 @@
+
+# Binary files
+kubectl
+minikube
+*.bin
+/bin/
+
+# Large files
+*.large
